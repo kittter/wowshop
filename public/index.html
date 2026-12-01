@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070b1d">
+<title>{{seo_title}}</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Playfair+Display:wght@700&display=swap&subset=cyrillic" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2322d3ee'/%3E%3Cstop offset='1' stop-color='%238b5cf6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M50 8l24 32H62l20 26H66l14 22H20l14-22H18l20-26H26z' fill='url(%23g)'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<header><div class="wrap">
+  <a class="logo" href="#top"><svg class="ic"><use href="/icons.svg#i-tree"/></svg>{{brand}}</a>
+  <nav><a href="#catalog">{{nav_catalog}}</a><a href="#delivery">{{nav_delivery}}</a><a href="#contacts">{{nav_contacts}}</a></nav>
+  <a class="btn alt" id="adminLink" href="/admin" hidden aria-label="Адмінка"><svg class="ic"><use href="/icons.svg#i-gear"/></svg><span class="lbl">Адмінка</span></a>
+  <button class="btn alt" data-act="orders" hidden><svg class="ic"><use href="/icons.svg#i-list"/></svg><span class="lbl">Мої замовлення</span></button>
+  <button class="btn alt" data-act="auth"><svg class="ic"><use href="/icons.svg#i-user"/></svg><span class="lbl">Увійти</span></button>
+  <button class="btn cartbtn" data-act="cart" aria-label="Відкрити кошик"><svg class="ic"><use href="/icons.svg#i-cart"/></svg><span class="lbl">Кошик</span><b class="cnt"></b></button>
+</div></header>
+
+<main id="top">
+<div class="hero">
+  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="snow" id="snow" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <span class="pill"><svg class="ic"><use href="/icons.svg#i-spark"/></svg>{{hero_pill}}</span>
+      <h1>{{hero_title1}} <span class="shine">{{hero_title2}}</span></h1>
+      <p>{{hero_text}}</p>
+      <div class="cta"><a class="btn red" href="#catalog" data-filter="ny"><svg class="ic"><use href="/icons.svg#i-gift"/></svg>{{hero_btn1}}</a><a class="btn alt" href="#catalog" data-filter="thermal"><svg class="ic"><use href="/icons.svg#i-therm"/></svg>{{hero_btn2}}</a></div>
+    </div>
+    <svg class="tree" viewBox="0 0 300 340" aria-hidden="true">
+      <defs>
+        <linearGradient id="gA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34e0c4"/><stop offset=".55" stop-color="#4f8cff"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+        <linearGradient id="gB" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff3b0"/><stop offset="1" stop-color="#ffb020"/></linearGradient>
+        <radialGradient id="gC"><stop offset="0" stop-color="#ffd98a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0"/></radialGradient>
+      </defs>
+      <circle cx="150" cy="180" r="150" fill="url(#gC)"/>
+      <path d="M150 44L220 136H188L248 220H204L276 300H24L96 220H52L112 136H80Z" fill="url(#gA)"/>
+      <path d="M150 44L220 136H188L248 220H204L276 300H150Z" fill="#fff" opacity=".08"/>
+      <rect x="132" y="300" width="36" height="28" rx="5" fill="#c1803a"/>
+      <path d="M92 150Q150 186 208 150M66 232Q150 276 234 232M44 292Q150 330 256 292" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 9"/>
+      <polygon class="star" points="150,8 157,28 178,28 161,40 168,60 150,48 132,60 139,40 122,28 143,28" fill="url(#gB)"/>
+      <g><circle class="o" cx="124" cy="156" r="7" fill="#ff4d7d"/><circle class="o" style="animation-delay:-.6s" cx="176" cy="170" r="7" fill="#ffc857"/><circle class="o" style="animation-delay:-1.2s" cx="104" cy="238" r="8" fill="#ffc857"/><circle class="o" style="animation-delay:-.3s" cx="162" cy="244" r="8" fill="#ff4d7d"/><circle class="o" style="animation-delay:-1.6s" cx="214" cy="250" r="7" fill="#fff"/><circle class="o" style="animation-delay:-.9s" cx="70" cy="288" r="8" fill="#ff4d7d"/><circle class="o" style="animation-delay:-1.9s" cx="136" cy="290" r="8" fill="#7dd3fc"/><circle class="o" style="animation-delay:-.4s" cx="206" cy="292" r="8" fill="#ffc857"/><circle class="o" style="animation-delay:-1.4s" cx="248" cy="290" r="7" fill="#fff"/></g>
+    </svg>
+  </div>
+</div>
+
+<div class="wrap"><div class="perks">
+  <div class="perk"><span class="ico"><svg class="ic"><use href="/icons.svg#i-truck"/></svg></span><div><b>{{perk1_t}}</b>{{perk1_s}}</div></div>
+  <div class="perk"><span class="ico"><svg class="ic"><use href="/icons.svg#i-card"/></svg></span><div><b>{{perk2_t}}</b>{{perk2_s}}</div></div>
+  <div class="perk"><span class="ico"><svg class="ic"><use href="/icons.svg#i-back"/></svg></span><div><b>{{perk3_t}}</b>{{perk3_s}}</div></div>
+  <div class="perk"><span class="ico"><svg class="ic"><use href="/icons.svg#i-box"/></svg></span><div><b>{{perk4_t}}</b>{{perk4_s}}</div></div>
+</div></div>
+
+<section id="catalog"><div class="wrap">
+  <h2><span class="gt">{{cat_title}}</span></h2><p class="sub">{{cat_sub}}</p>
+  <div class="tabs" id="tabs" role="group" aria-label="Категорії"></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section id="delivery"><div class="wrap">
+  <h2><span class="gt">{{del_title}}</span></h2><p class="sub">{{del_sub}}</p>
+  <div class="info">
+    <div><span class="ico"><svg class="ic"><use href="/icons.svg#i-truck"/></svg></span><h3>{{info1_t}}</h3><ul>{{info1_list}}</ul></div>
+    <div><span class="ico"><svg class="ic"><use href="/icons.svg#i-card"/></svg></span><h3>{{info2_t}}</h3><ul>{{info2_list}}</ul></div>
+    <div><span class="ico"><svg class="ic"><use href="/icons.svg#i-back"/></svg></span><h3>{{info3_t}}</h3><p>{{info3_text}}</p></div>
+  </div>
+</div></section>
+</main>
+
+<footer id="contacts"><div class="wrap">
+  <div><b>{{brand}}</b><br>{{foot_hours}}</div>
+  <div>Телефон: <a href="{{phone_href}}">{{phone}}</a><br>Telegram: <a href="{{tg_href}}" rel="noopener">{{tg_label}}</a></div>
+  <div>{{foot_copy}}<br><a href="/privacy">Політика конфіденційності</a> · <a href="#" id="cookieSet">Налаштування cookies</a></div>
+</div></footer>
+
+<nav class="mbar" aria-label="Навігація">
+  <a href="#catalog"><svg class="ic"><use href="/icons.svg#i-grid"/></svg>Каталог</a>
+  <button data-act="orders" hidden><svg class="ic"><use href="/icons.svg#i-list"/></svg>Замовлення</button>
+  <button data-act="auth"><svg class="ic"><use href="/icons.svg#i-user"/></svg><span class="lbl2">Увійти</span></button>
+  <button data-act="cart"><svg class="ic"><use href="/icons.svg#i-cart"/></svg>Кошик<b class="cnt"></b></button>
+</nav>
+
+<div class="veil" id="veil"></div>
+<aside class="drawer" id="drawer" aria-label="Кошик" aria-hidden="true">
+  <div class="dh"><h2>Кошик</h2><button class="btn alt sm" id="closeCart" aria-label="Закрити"><svg class="ic"><use href="/icons.svg#i-x"/></svg></button></div>
+  <div class="dbody" id="dbody"></div>
+</aside>
+
+<dialog id="authDlg">
+  <div class="tabs"><button class="tab" data-m="login" aria-pressed="true">Вхід</button><button class="tab" data-m="register" aria-pressed="false">Реєстрація</button></div>
+  <form id="authForm" novalidate>
+    <label id="nameRow" hidden>Ім’я<input name="name" autocomplete="name"></label>
+    <label>Email<input name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="none"></label>
+    <label id="phoneRow" hidden>Телефон<input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+380…"></label>
+    <label>Пароль<input name="password" type="password" autocomplete="current-password"><span class="note" id="pwNote" hidden>Мінімум 10 символів</span></label>
+    <div class="err" id="authErr"></div>
+    <div class="row"><button class="btn red" type="submit" id="authSubmit" style="flex:1">Увійти</button><button class="btn alt" type="button" id="authCancel">Скасувати</button></div>
+  </form>
+  <div id="socialBox" hidden><div class="or">або</div><div id="gBtn"></div><button class="btn alt" id="aBtn" type="button" hidden>Продовжити з Apple</button></div>
+</dialog>
+<dialog id="ordersDlg"><div class="row" style="justify-content:space-between"><h2>Мої замовлення</h2><button class="btn alt sm" id="ordersClose" aria-label="Закрити"><svg class="ic"><use href="/icons.svg#i-x"/></svg></button></div><div id="ordersBody"></div></dialog>
+<dialog id="prodDlg" class="pd" aria-label="Товар"><div id="prodBody"></div></dialog>
+<div class="toast" id="toast" role="status"></div>
+<div class="consent" id="consent" hidden role="dialog" aria-label="Cookies"><p>Ми використовуємо cookies та піксель для вимірювання реклами. Дозволити? <a href="/privacy">Докладніше</a></p><div class="row"><button class="btn red sm" id="cYes" type="button">Дозволити</button><button class="btn alt sm" id="cNo" type="button">Відхилити</button></div></div>
+<script src="/track.js"></script>
+<script src="/shop.js"></script>
+</body>
+</html>

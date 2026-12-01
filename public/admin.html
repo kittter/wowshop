@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Адмін-панель — WOW Market</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Playfair+Display:wght@700&display=swap&subset=cyrillic" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="/">🎄 Адмін-панель</a>
+  <span id="who" style="font-size:14px;color:#b9c9dc"></span>
+  <a class="btn alt" href="/">На сайт</a>
+  <button class="btn alt" id="logout" hidden>Вийти</button>
+</div></header>
+<main class="wrap">
+  <div id="loginBox" hidden style="max-width:380px;margin:50px auto">
+    <h2>Вхід для співробітників</h2>
+    <form id="loginForm" novalidate>
+      <label>Email<input name="email" type="email" autocomplete="email"></label>
+      <label>Пароль<input name="password" type="password" autocomplete="current-password"></label>
+      <div class="err" id="lerr"></div>
+      <button class="btn red" type="submit">Увійти</button>
+    </form>
+    <form id="tfaForm" hidden novalidate>
+      <p class="note">Введіть 6-значний код із застосунку-автентифікатора або одноразовий код відновлення.</p>
+      <label>Код<input name="code" inputmode="numeric" autocomplete="one-time-code"></label>
+      <div class="err" id="terr"></div>
+      <button class="btn red" type="submit">Підтвердити</button>
+    </form>
+  </div>
+  <div id="app" hidden>
+    <div class="top"><div class="tabs" id="tabs" style="margin:0"></div></div>
+    <div id="view"></div>
+  </div>
+</main>
+<div class="toast" id="toast" role="status"></div>
+<script src="/admin.js"></script>
+</body>
+</html>
