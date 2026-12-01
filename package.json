@@ -1,0 +1,9 @@
+{
+  "name": "teplo-shop",
+  "version": "1.0.0",
+  "description": "Интернет-магазин: новогодние товары и термобельё",
+  "main": "server.js",
+  "scripts": { "start": "node --disable-warning=ExperimentalWarning server.js" },
+  "engines": { "node": ">=22.13" },
+  "license": "UNLICENSED"
+}
